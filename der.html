@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="UTF-8">
+  <title>واژگان der</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="back-btn">بازگشت</a>
+    <h1 id="categoryTitle">واژگان der</h1>
+  </header>
+
+  <section id="categoryPage" class="page active">
+
+    <div id="categoryContent"></div>
+
+  </section>
+
+
+  <section id="trainerPage" class="page" style="display:none;">
+
+    <button class="back-btn" onclick="goBack()">بازگشت</button>
+
+    <h2 id="meaningTitle"></h2>
+
+    <div id="progressInfo" class="progress-info"></div>
+
+    <div id="flashCard" class="card"></div>
+
+    <div id="encouragement" class="encouragement"></div>
+
+    <input id="inputArea" class="input-area" type="text">
+
+    <button id="nextBtn" onclick="nextWord()">بعدی</button>
+
+  </section>
+
+  <script src="app.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      await loadWords();
+      openCategory("der");
+    });
+  </script>
+
+</body>
+
+</html>

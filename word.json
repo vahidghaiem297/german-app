@@ -1,0 +1,1820 @@
+[
+  {
+    "id": 1,
+    "word": "ab",
+    "article": "",
+    "fa": "از"
+  },
+  {
+    "id": 2,
+    "word": "aber",
+    "article": "",
+    "fa": "اما"
+  },
+  {
+    "id": 3,
+    "word": "abgeben",
+    "article": "",
+    "fa": "تحویل دادن"
+  },
+  {
+    "id": 4,
+    "word": "abholen",
+    "article": "",
+    "fa": "(رفتن و) گرفتن"
+  },
+  {
+    "id": 5,
+    "word": "an",
+    "article": "",
+    "fa": "در (زمان)"
+  },
+  {
+    "id": 6,
+    "word": "an sein",
+    "article": "",
+    "fa": "روشن بودن"
+  },
+  {
+    "id": 7,
+    "word": "anbieten",
+    "article": "",
+    "fa": "عرضه کردن"
+  },
+  {
+    "id": 8,
+    "word": "anfang",
+    "article": "der",
+    "fa": "شروع"
+  },
+  {
+    "id": 9,
+    "word": "anfangen",
+    "article": "",
+    "fa": "شروع کردن"
+  },
+  {
+    "id": 10,
+    "word": "ankommen",
+    "article": "",
+    "fa": "رسیدن"
+  },
+  {
+    "id": 11,
+    "word": "ankreuzen",
+    "article": "",
+    "fa": "علامت زدن"
+  },
+  {
+    "id": 12,
+    "word": "ankunft",
+    "article": "die",
+    "fa": "ورود"
+  },
+  {
+    "id": 13,
+    "word": "anmachen",
+    "article": "",
+    "fa": "روشن کردن"
+  },
+  {
+    "id": 14,
+    "word": "anschluss",
+    "article": "der",
+    "fa": "اتصال"
+  },
+  {
+    "id": 15,
+    "word": "antwort",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 16,
+    "word": "antwortchen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 17,
+    "word": "antworte",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 18,
+    "word": "antworten",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 19,
+    "word": "antworter",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 20,
+    "word": "antwortheit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 21,
+    "word": "antwortkeit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 22,
+    "word": "antwortung",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 23,
+    "word": "arbeit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 24,
+    "word": "arbeitchen",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 25,
+    "word": "arbeite",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 26,
+    "word": "arbeiten",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 27,
+    "word": "arbeiter",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 28,
+    "word": "Arbeitgeber",
+    "article": "der",
+    "fa": "کارفرما"
+  },
+  {
+    "id": 29,
+    "word": "arbeitheit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 30,
+    "word": "arbeitkeit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 31,
+    "word": "Arbeitnehmer",
+    "article": "der",
+    "fa": "کارمند"
+  },
+  {
+    "id": 32,
+    "word": "Arbeitsplatz",
+    "article": "der",
+    "fa": "محل کار"
+  },
+  {
+    "id": 33,
+    "word": "arbeitung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 34,
+    "word": "auch",
+    "article": "",
+    "fa": "همچنین"
+  },
+  {
+    "id": 35,
+    "word": "auf",
+    "article": "",
+    "fa": "به"
+  },
+  {
+    "id": 36,
+    "word": "auf sein",
+    "article": "",
+    "fa": "باز بودن"
+  },
+  {
+    "id": 37,
+    "word": "aufhören",
+    "article": "",
+    "fa": "تمام کردن"
+  },
+  {
+    "id": 38,
+    "word": "aus",
+    "article": "",
+    "fa": "از"
+  },
+  {
+    "id": 39,
+    "word": "aus sein",
+    "article": "",
+    "fa": "تمام شدن"
+  },
+  {
+    "id": 40,
+    "word": "ausfüllen",
+    "article": "",
+    "fa": "پر کردن"
+  },
+  {
+    "id": 41,
+    "word": "ausgang",
+    "article": "der",
+    "fa": "در خروج"
+  },
+  {
+    "id": 42,
+    "word": "auskunft",
+    "article": "die",
+    "fa": "اطلاعات"
+  },
+  {
+    "id": 43,
+    "word": "ausmachen",
+    "article": "",
+    "fa": "خاموش کردن"
+  },
+  {
+    "id": 44,
+    "word": "aussage",
+    "article": "die",
+    "fa": "گفته"
+  },
+  {
+    "id": 45,
+    "word": "aussehen",
+    "article": "",
+    "fa": "به نظر رسیدن"
+  },
+  {
+    "id": 46,
+    "word": "Bahnhof",
+    "article": "der",
+    "fa": "ایستگاه قطار"
+  },
+  {
+    "id": 47,
+    "word": "bedeuten",
+    "article": "",
+    "fa": "به معنی (چیزی) بودن"
+  },
+  {
+    "id": 48,
+    "word": "beginnen",
+    "article": "",
+    "fa": "شروع کردن"
+  },
+  {
+    "id": 49,
+    "word": "bei",
+    "article": "",
+    "fa": "پیش"
+  },
+  {
+    "id": 50,
+    "word": "beispiel",
+    "article": "das",
+    "fa": "مثال"
+  },
+  {
+    "id": 51,
+    "word": "bekommen",
+    "article": "",
+    "fa": "دریافت کردن"
+  },
+  {
+    "id": 52,
+    "word": "benutzen",
+    "article": "",
+    "fa": "استفاده کردن"
+  },
+  {
+    "id": 53,
+    "word": "Beruf",
+    "article": "der",
+    "fa": "شغل"
+  },
+  {
+    "id": 54,
+    "word": "besichtigen",
+    "article": "",
+    "fa": "بازدید کردن"
+  },
+  {
+    "id": 55,
+    "word": "besuchen",
+    "article": "",
+    "fa": "دیدن کردن"
+  },
+  {
+    "id": 56,
+    "word": "Bewerbung",
+    "article": "die",
+    "fa": "درخواست شغلی"
+  },
+  {
+    "id": 57,
+    "word": "bis",
+    "article": "",
+    "fa": "تا"
+  },
+  {
+    "id": 58,
+    "word": "bleiben",
+    "article": "",
+    "fa": "ماندن"
+  },
+  {
+    "id": 59,
+    "word": "dann",
+    "article": "",
+    "fa": "سپس"
+  },
+  {
+    "id": 60,
+    "word": "dauern",
+    "article": "",
+    "fa": "طول کشیدن"
+  },
+  {
+    "id": 61,
+    "word": "denn",
+    "article": "",
+    "fa": "چون"
+  },
+  {
+    "id": 62,
+    "word": "drücken",
+    "article": "",
+    "fa": "فشار دادن"
+  },
+  {
+    "id": 63,
+    "word": "durch",
+    "article": "",
+    "fa": "از طریق"
+  },
+  {
+    "id": 64,
+    "word": "dürfen",
+    "article": "",
+    "fa": "اجازه داشتن"
+  },
+  {
+    "id": 65,
+    "word": "empfehlen",
+    "article": "",
+    "fa": "توصیه کردن"
+  },
+  {
+    "id": 66,
+    "word": "ende",
+    "article": "das",
+    "fa": "آخر"
+  },
+  {
+    "id": 67,
+    "word": "enden",
+    "article": "",
+    "fa": "تمام شدن"
+  },
+  {
+    "id": 68,
+    "word": "ergebnis",
+    "article": "das",
+    "fa": "نتیجه"
+  },
+  {
+    "id": 69,
+    "word": "erklären",
+    "article": "",
+    "fa": "توضیح دادن"
+  },
+  {
+    "id": 70,
+    "word": "erlauben",
+    "article": "",
+    "fa": "اجازه دادن"
+  },
+  {
+    "id": 71,
+    "word": "erzählen",
+    "article": "",
+    "fa": "تعریف کردن"
+  },
+  {
+    "id": 72,
+    "word": "Fahrkarte",
+    "article": "die",
+    "fa": "بلیط"
+  },
+  {
+    "id": 73,
+    "word": "fehlen",
+    "article": "",
+    "fa": "نبودن"
+  },
+  {
+    "id": 74,
+    "word": "fieber",
+    "article": "das",
+    "fa": "تب"
+  },
+  {
+    "id": 75,
+    "word": "finden",
+    "article": "",
+    "fa": "پیدا کردن"
+  },
+  {
+    "id": 76,
+    "word": "Firma",
+    "article": "die",
+    "fa": "شرکت"
+  },
+  {
+    "id": 77,
+    "word": "Flug",
+    "article": "der",
+    "fa": "پرواز"
+  },
+  {
+    "id": 78,
+    "word": "frage",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 79,
+    "word": "fragechen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 80,
+    "word": "fragee",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 81,
+    "word": "frageen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 82,
+    "word": "frageer",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 83,
+    "word": "frageheit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 84,
+    "word": "fragekeit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 85,
+    "word": "frageung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 86,
+    "word": "freund",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 87,
+    "word": "freundchen",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 88,
+    "word": "freunde",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 89,
+    "word": "freunden",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 90,
+    "word": "freunder",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 91,
+    "word": "freundheit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 92,
+    "word": "freundkeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 93,
+    "word": "freundung",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 94,
+    "word": "führung",
+    "article": "die",
+    "fa": "تور"
+  },
+  {
+    "id": 95,
+    "word": "für",
+    "article": "",
+    "fa": "برای"
+  },
+  {
+    "id": 96,
+    "word": "garten",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 97,
+    "word": "gartenchen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 98,
+    "word": "gartene",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 99,
+    "word": "gartenen",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 100,
+    "word": "gartener",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 101,
+    "word": "gartenheit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 102,
+    "word": "gartenkeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 103,
+    "word": "gartenung",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 104,
+    "word": "geben",
+    "article": "",
+    "fa": "دادن"
+  },
+  {
+    "id": 105,
+    "word": "gefallen",
+    "article": "",
+    "fa": "خوش آمدن"
+  },
+  {
+    "id": 106,
+    "word": "gegen",
+    "article": "",
+    "fa": "مخالف"
+  },
+  {
+    "id": 107,
+    "word": "Gehalt",
+    "article": "das",
+    "fa": "حقوق"
+  },
+  {
+    "id": 108,
+    "word": "gehören",
+    "article": "",
+    "fa": "متعلق بودن"
+  },
+  {
+    "id": 109,
+    "word": "gewicht",
+    "article": "das",
+    "fa": "وزن"
+  },
+  {
+    "id": 110,
+    "word": "gewinnen",
+    "article": "",
+    "fa": "پیروز شدن"
+  },
+  {
+    "id": 111,
+    "word": "glauben",
+    "article": "",
+    "fa": "باور داشتن"
+  },
+  {
+    "id": 112,
+    "word": "glück",
+    "article": "das",
+    "fa": "شانس"
+  },
+  {
+    "id": 113,
+    "word": "gruppe",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 114,
+    "word": "gruppechen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 115,
+    "word": "gruppeen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 116,
+    "word": "gruppeer",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 117,
+    "word": "gruppeheit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 118,
+    "word": "gruppekeit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 119,
+    "word": "gruppeung",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 120,
+    "word": "größe",
+    "article": "die",
+    "fa": "سایز"
+  },
+  {
+    "id": 121,
+    "word": "haus",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 122,
+    "word": "Hausaufgabe",
+    "article": "die",
+    "fa": "تکلیف"
+  },
+  {
+    "id": 123,
+    "word": "hauschen",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 124,
+    "word": "hause",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 125,
+    "word": "hausen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 126,
+    "word": "hauser",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 127,
+    "word": "hausheit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 128,
+    "word": "hauskeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 129,
+    "word": "hausung",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 130,
+    "word": "holen",
+    "article": "",
+    "fa": "گرفتن"
+  },
+  {
+    "id": 131,
+    "word": "Hotel",
+    "article": "das",
+    "fa": "هتل"
+  },
+  {
+    "id": 132,
+    "word": "idee",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 133,
+    "word": "ideechen",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 134,
+    "word": "ideee",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 135,
+    "word": "ideeen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 136,
+    "word": "ideeer",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 137,
+    "word": "ideeheit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 138,
+    "word": "ideekeit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 139,
+    "word": "ideeung",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 140,
+    "word": "in",
+    "article": "",
+    "fa": "به"
+  },
+  {
+    "id": 141,
+    "word": "karte",
+    "article": "die",
+    "fa": "کارت‌پستال"
+  },
+  {
+    "id": 142,
+    "word": "kind",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 143,
+    "word": "kindchen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 144,
+    "word": "kinde",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 145,
+    "word": "kinden",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 146,
+    "word": "kinder",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 147,
+    "word": "kindheit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 148,
+    "word": "kindkeit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 149,
+    "word": "kindung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 150,
+    "word": "Koffer",
+    "article": "der",
+    "fa": "چمدان"
+  },
+  {
+    "id": 151,
+    "word": "Kollege",
+    "article": "der",
+    "fa": "همکار (مذکر)"
+  },
+  {
+    "id": 152,
+    "word": "Kollegin",
+    "article": "die",
+    "fa": "همکار (مونث)"
+  },
+  {
+    "id": 153,
+    "word": "kriegen",
+    "article": "",
+    "fa": "گرفتن"
+  },
+  {
+    "id": 154,
+    "word": "können",
+    "article": "",
+    "fa": "توانستن"
+  },
+  {
+    "id": 155,
+    "word": "kümmern",
+    "article": "",
+    "fa": "مراقبت کردن"
+  },
+  {
+    "id": 156,
+    "word": "leben",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 157,
+    "word": "lebenchen",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 158,
+    "word": "lebene",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 159,
+    "word": "lebenen",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 160,
+    "word": "lebener",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 161,
+    "word": "lebenheit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 162,
+    "word": "lebenkeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 163,
+    "word": "Lebenslauf",
+    "article": "der",
+    "fa": "رزومه"
+  },
+  {
+    "id": 164,
+    "word": "lebenung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 165,
+    "word": "legen",
+    "article": "",
+    "fa": "دراز کشیدن"
+  },
+  {
+    "id": 166,
+    "word": "Lehrer",
+    "article": "der",
+    "fa": "معلم (مذکر)"
+  },
+  {
+    "id": 167,
+    "word": "Lehrerin",
+    "article": "die",
+    "fa": "معلم (مونث)"
+  },
+  {
+    "id": 168,
+    "word": "lied",
+    "article": "das",
+    "fa": "ترانه"
+  },
+  {
+    "id": 169,
+    "word": "liegen",
+    "article": "",
+    "fa": "دراز کشیدن"
+  },
+  {
+    "id": 170,
+    "word": "maschine",
+    "article": "die",
+    "fa": "دستگاه"
+  },
+  {
+    "id": 171,
+    "word": "mit",
+    "article": "",
+    "fa": "با"
+  },
+  {
+    "id": 172,
+    "word": "mitbringen",
+    "article": "",
+    "fa": "با خود آوردن"
+  },
+  {
+    "id": 173,
+    "word": "mitkommen",
+    "article": "",
+    "fa": "به همراه آمدن"
+  },
+  {
+    "id": 174,
+    "word": "mitmachen",
+    "article": "",
+    "fa": "همراه شدن"
+  },
+  {
+    "id": 175,
+    "word": "mitnehmen",
+    "article": "",
+    "fa": "همراه خود بردن"
+  },
+  {
+    "id": 176,
+    "word": "mitte",
+    "article": "die",
+    "fa": "وسط"
+  },
+  {
+    "id": 177,
+    "word": "möchten",
+    "article": "",
+    "fa": "میل داشتن"
+  },
+  {
+    "id": 178,
+    "word": "mögen",
+    "article": "",
+    "fa": "دوست داشتن"
+  },
+  {
+    "id": 179,
+    "word": "müssen",
+    "article": "",
+    "fa": "مجبور بودن"
+  },
+  {
+    "id": 180,
+    "word": "nach",
+    "article": "",
+    "fa": "بعد از"
+  },
+  {
+    "id": 181,
+    "word": "name",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 182,
+    "word": "namechen",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 183,
+    "word": "namee",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 184,
+    "word": "nameen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 185,
+    "word": "nameer",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 186,
+    "word": "nameheit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 187,
+    "word": "namekeit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 188,
+    "word": "nameung",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 189,
+    "word": "nehmen",
+    "article": "",
+    "fa": "گرفتن (وسایل نقلیه)"
+  },
+  {
+    "id": 190,
+    "word": "noch",
+    "article": "",
+    "fa": "دیگر"
+  },
+  {
+    "id": 191,
+    "word": "Note",
+    "article": "die",
+    "fa": "نمره"
+  },
+  {
+    "id": 192,
+    "word": "oder",
+    "article": "",
+    "fa": "یا"
+  },
+  {
+    "id": 193,
+    "word": "ohne",
+    "article": "",
+    "fa": "بدون"
+  },
+  {
+    "id": 194,
+    "word": "ordnung",
+    "article": "die",
+    "fa": "ترتیب"
+  },
+  {
+    "id": 195,
+    "word": "ort",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 196,
+    "word": "ortchen",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 197,
+    "word": "orte",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 198,
+    "word": "orten",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 199,
+    "word": "orter",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 200,
+    "word": "ortheit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 201,
+    "word": "ortkeit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 202,
+    "word": "ortung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 203,
+    "word": "plan",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 204,
+    "word": "planchen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 205,
+    "word": "plane",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 206,
+    "word": "planen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 207,
+    "word": "planer",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 208,
+    "word": "planheit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 209,
+    "word": "plankeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 210,
+    "word": "planung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 211,
+    "word": "problem",
+    "article": "das",
+    "fa": "مشکل"
+  },
+  {
+    "id": 212,
+    "word": "Prüfung",
+    "article": "die",
+    "fa": "امتحان"
+  },
+  {
+    "id": 213,
+    "word": "rauchen",
+    "article": "",
+    "fa": "سیگار کشیدن"
+  },
+  {
+    "id": 214,
+    "word": "raum",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 215,
+    "word": "raumchen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 216,
+    "word": "raume",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 217,
+    "word": "raumen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 218,
+    "word": "raumer",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 219,
+    "word": "raumheit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 220,
+    "word": "raumkeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 221,
+    "word": "raumung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 222,
+    "word": "reise",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 223,
+    "word": "reisechen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 224,
+    "word": "reisee",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 225,
+    "word": "reiseen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 226,
+    "word": "reiseer",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 227,
+    "word": "reiseheit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 228,
+    "word": "reisekeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 229,
+    "word": "reiseung",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 230,
+    "word": "Reservierung",
+    "article": "die",
+    "fa": "رزرو"
+  },
+  {
+    "id": 231,
+    "word": "riechen",
+    "article": "",
+    "fa": "بویدن"
+  },
+  {
+    "id": 232,
+    "word": "Schule",
+    "article": "die",
+    "fa": "مدرسه"
+  },
+  {
+    "id": 233,
+    "word": "seit",
+    "article": "",
+    "fa": "از (زمان) تا حالا"
+  },
+  {
+    "id": 234,
+    "word": "Semester",
+    "article": "das",
+    "fa": "ترم"
+  },
+  {
+    "id": 235,
+    "word": "sitzen",
+    "article": "",
+    "fa": "نشستن"
+  },
+  {
+    "id": 236,
+    "word": "so",
+    "article": "",
+    "fa": "به این صورت"
+  },
+  {
+    "id": 237,
+    "word": "sollen",
+    "article": "",
+    "fa": "مجبور بودن"
+  },
+  {
+    "id": 238,
+    "word": "spiel",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 239,
+    "word": "spielchen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 240,
+    "word": "spiele",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 241,
+    "word": "spielen",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 242,
+    "word": "spieler",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 243,
+    "word": "spielheit",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 244,
+    "word": "spielkeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 245,
+    "word": "spielung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 246,
+    "word": "Sprache",
+    "article": "die",
+    "fa": "زبان"
+  },
+  {
+    "id": 247,
+    "word": "sprachechen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 248,
+    "word": "sprachee",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 249,
+    "word": "spracheen",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 250,
+    "word": "spracheer",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 251,
+    "word": "spracheheit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 252,
+    "word": "sprachekeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 253,
+    "word": "spracheung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 254,
+    "word": "stehen",
+    "article": "",
+    "fa": "توقف کردن"
+  },
+  {
+    "id": 255,
+    "word": "stellen",
+    "article": "",
+    "fa": "گذاشتن"
+  },
+  {
+    "id": 256,
+    "word": "Straße",
+    "article": "die",
+    "fa": "خیابان"
+  },
+  {
+    "id": 257,
+    "word": "suchen",
+    "article": "",
+    "fa": "جست‌وجو کردن"
+  },
+  {
+    "id": 258,
+    "word": "tag",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 259,
+    "word": "tagchen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 260,
+    "word": "tage",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 261,
+    "word": "tagen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 262,
+    "word": "tager",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 263,
+    "word": "tagheit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 264,
+    "word": "tagkeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 265,
+    "word": "tagung",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 266,
+    "word": "tun",
+    "article": "",
+    "fa": "انجام دادن"
+  },
+  {
+    "id": 267,
+    "word": "um",
+    "article": "",
+    "fa": "در (زمان)"
+  },
+  {
+    "id": 268,
+    "word": "und",
+    "article": "",
+    "fa": "و"
+  },
+  {
+    "id": 269,
+    "word": "Universität",
+    "article": "die",
+    "fa": "دانشگاه"
+  },
+  {
+    "id": 270,
+    "word": "unter",
+    "article": "",
+    "fa": "زیر"
+  },
+  {
+    "id": 271,
+    "word": "Unterricht",
+    "article": "der",
+    "fa": "کلاس / تدریس"
+  },
+  {
+    "id": 272,
+    "word": "verdienen",
+    "article": "",
+    "fa": "درآمد داشتن"
+  },
+  {
+    "id": 273,
+    "word": "Verkehr",
+    "article": "der",
+    "fa": "ترافیک / حمل‌ونقل"
+  },
+  {
+    "id": 274,
+    "word": "von",
+    "article": "",
+    "fa": "[نشانه مالکیت]"
+  },
+  {
+    "id": 275,
+    "word": "vor",
+    "article": "",
+    "fa": "جلوی"
+  },
+  {
+    "id": 276,
+    "word": "weg",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 277,
+    "word": "weg sein",
+    "article": "",
+    "fa": "رفته بودن"
+  },
+  {
+    "id": 278,
+    "word": "wegchen",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 279,
+    "word": "wege",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 280,
+    "word": "wegen",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 281,
+    "word": "weger",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 282,
+    "word": "wegheit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 283,
+    "word": "wegkeit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 284,
+    "word": "wegung",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 285,
+    "word": "werden",
+    "article": "",
+    "fa": "شدن"
+  },
+  {
+    "id": 286,
+    "word": "wollen",
+    "article": "",
+    "fa": "خواستن"
+  },
+  {
+    "id": 287,
+    "word": "wort",
+    "article": "das",
+    "fa": "واژه"
+  },
+  {
+    "id": 288,
+    "word": "zeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 289,
+    "word": "zeitchen",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 290,
+    "word": "zeite",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 291,
+    "word": "zeiten",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 292,
+    "word": "zeiter",
+    "article": "die",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 293,
+    "word": "zeitheit",
+    "article": "das",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 294,
+    "word": "zeitkeit",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 295,
+    "word": "zeitung",
+    "article": "der",
+    "fa": "ترجمه نمونه"
+  },
+  {
+    "id": 296,
+    "word": "zigarette",
+    "article": "die",
+    "fa": "سیگار"
+  },
+  {
+    "id": 297,
+    "word": "zoll",
+    "article": "der",
+    "fa": "گمرک"
+  },
+  {
+    "id": 298,
+    "word": "zu",
+    "article": "",
+    "fa": "در (زمان)"
+  },
+  {
+    "id": 299,
+    "word": "zu sein",
+    "article": "",
+    "fa": "بسته بودن"
+  },
+  {
+    "id": 300,
+    "word": "Zug",
+    "article": "der",
+    "fa": "قطار"
+  },
+  {
+    "id": 301,
+    "word": "zum beispiel",
+    "article": "",
+    "fa": "برای مثال"
+  },
+  {
+    "id": 302,
+    "word": "zwischen",
+    "article": "",
+    "fa": "بین"
+  },
+  {
+    "id": 303,
+    "word": "über",
+    "article": "",
+    "fa": "بالای"
+  }
+]

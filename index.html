@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>واژگان آلمانی</title>
+  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container">
+
+    <!-- صفحه اصلی -->
+    <section id="homePage" class="page active">
+      <h1 class="title">واژگان آلمانی</h1>
+      <p class="subtitle">یکی از سه دسته را انتخاب کنید</p>
+
+      <div class="menu">
+        <button class="box der" onclick="openCategory('der')">
+          <span>der</span>
+        </button>
+        <button class="box die" onclick="openCategory('die')">
+          <span>die</span>
+        </button>
+        <button class="box das" onclick="openCategory('das')">
+          <span>das</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- صفحه انتخاب -->
+    <section id="categoryPage" class="page" style="display:none;">
+      <div class="topbar">
+        <button class="back-btn" onclick="goHome()">بازگشت</button>
+        <h2 id="categoryTitle">دسته‌بندی</h2>
+        <div style="width:88px;"></div>
+      </div>
+
+      <div class="choice-grid">
+        <button class="choice-card" onclick="showWordList()">
+          <h3>لیست واژگان</h3>
+          <p>نمایش همه کلمات این دسته</p>
+        </button>
+
+        <button class="choice-card" onclick="showTrainer()">
+          <h3>تمرین نوشتن</h3>
+          <p>ورود به تمرین حرف‌به‌حرف</p>
+        </button>
+      </div>
+
+      <div id="categoryContent"></div>
+    </section>
+
+    <!-- صفحه تمرین -->
+    <section id="trainerPage" class="page" style="display:none;">
+      <div class="topbar">
+        <button class="back-btn" onclick="backToCategory()">بازگشت</button>
+        <div>
+          <h2 id="meaningTitle"></h2>
+          <div id="progressInfo" class="progress-info"></div>
+        </div>
+        <div style="width:88px;"></div>
+      </div>
+
+
+
+      <div id="encouragement" class="encouragement"></div>
+
+      <!-- اینپوت‌های حرف‌به‌حرف -->
+      <div id="inputArea" class="input-area"></div>
+
+      <!-- ⭐ کیبورد اختصاصی حروف (اضافه شده) -->
+      <div id="letterButtons" class="letter-buttons"></div>
+
+      <div class="buttons">
+        <button id="checkBtn" class="primary-btn" onclick="checkAnswer()">بررسی</button>
+        <button id="nextBtn" class="secondary-btn" disabled onclick="nextWord()">بعدی</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+
+
+</body>
+</html>
